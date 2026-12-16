@@ -67,3 +67,8 @@ from v16, so every older URL stays valid.
 | `explore/learning/back/how-do-birds-know-where-to-go.webp` (768 × 768) | `0d8cf23d…` (2839 × 2839) | How do birds know where to go? Grey Earth in field lines, drawn with `mix-blend-mode: multiply` |
 | `explore/learning/back/why-do-cats-always-land-on-their-feet.webp` (768 × 318) | `80637024…` (3664 × 1518) | Why do cats always land on their feet? A spine, transparent |
 | `explore/learning/back/how-do-dolphins-see-underwater.webp` (768 × 478) | `b909b2e8…` (4096 × 2551) | How do dolphins "see" underwater? Blue sound waves, transparent |
+
+## v18 — birds card back, fully transparent
+`explore/learning/back/how-do-birds-know-where-to-go.webp` re-exported from the same Figma image (`0d8cf23d…`), 768 × 768:
+every pixel under alpha 24 (the source's near-transparent background, alpha 2–13) is now fully transparent, so the
+picture draws only the line drawing, with or without `mix-blend-mode: multiply`. Every other file is unchanged from v17.
