@@ -56,3 +56,14 @@ Seven `explore/spaces` pictures replaced with new 1536 × 1024 exports, same pat
 (`wpMHFwV1gK6Th6HGqWN0uR`, node `1172:15087`, the 476 × 320 "event thumb") exported at scale 2,
 WebP quality 85, metadata stripped. Every other file is unchanged from v15, so every older URL stays
 valid.
+
+## v17 — learning card back pictures
+The pictures on the back of the three learning cards Figma flips on click (EN and AR, before and after login; the card
+component's click variant). Scaled to 768 px wide, WebP quality 85, metadata stripped. Every other file is unchanged
+from v16, so every older URL stays valid.
+
+| file | from Figma image | card |
+|---|---|---|
+| `explore/learning/back/how-do-birds-know-where-to-go.webp` (768 × 768) | `0d8cf23d…` (2839 × 2839) | How do birds know where to go? Grey Earth in field lines, drawn with `mix-blend-mode: multiply` |
+| `explore/learning/back/why-do-cats-always-land-on-their-feet.webp` (768 × 318) | `80637024…` (3664 × 1518) | Why do cats always land on their feet? A spine, transparent |
+| `explore/learning/back/how-do-dolphins-see-underwater.webp` (768 × 478) | `b909b2e8…` (4096 × 2551) | How do dolphins "see" underwater? Blue sound waves, transparent |
